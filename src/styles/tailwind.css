@@ -1,0 +1,42 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    font-family: Georgia, "Times New Roman", serif;
+    background: #e7edf8;
+    color: #1f2937;
+  }
+
+  body {
+    margin: 0;
+    min-height: 100vh;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+}
+
+@layer components {
+  .phone-shell {
+    @apply mx-auto min-h-screen w-full max-w-[430px] overflow-hidden bg-brand-bg shadow-[0_18px_45px_rgba(15,23,42,0.18)];
+  }
+
+  .card-surface {
+    @apply rounded-2xl bg-white shadow-card ring-1 ring-slate-100;
+  }
+
+  .section-pad {
+    @apply px-5 pb-28 pt-5;
+  }
+
+  .badge-pill {
+    @apply inline-flex items-center rounded-full px-3 py-1 text-xs font-semibold;
+  }
+
+  .input-field {
+    @apply w-full rounded-2xl border-2 border-brand-blue/30 bg-white px-4 py-3 text-base text-slate-700 outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/15;
+  }
+}
