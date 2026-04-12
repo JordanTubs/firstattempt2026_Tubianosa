@@ -53,11 +53,15 @@ Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwi
 
 Below are the screenshots of the web application.
 
+**Login Page | Alumni Dashboard | Alumni Profile**
+
 <p>
   <img src="./image.png" alt="Login Page" width="250" />
   <img src="./image-1.png" alt="Alumni Dashboard" width="250" />
   <img src="./image-2.png" alt="Alumni Profile" width="250" />
 </p>
+
+**Select Document | Schedule Appointment | Review Request**
 
 <p>
   <img src="./image-3.png" alt="Select Document" width="250" />
@@ -65,11 +69,15 @@ Below are the screenshots of the web application.
   <img src="./image-5.png" alt="Review Request" width="250" />
 </p>
 
+**Order Tracker | Staff Login | Staff Dashboard**
+
 <p>
   <img src="./image-6.png" alt="Order Tracker" width="250" />
   <img src="./image-7.png" alt="Staff Login" width="250" />
   <img src="./image-8.png" alt="Staff Dashboard" width="250" />
 </p>
+
+**Staff Profile | Staff Management | Additional Screenshot**
 
 <p>
   <img src="./image-9.png" alt="Staff Profile" width="250" />
