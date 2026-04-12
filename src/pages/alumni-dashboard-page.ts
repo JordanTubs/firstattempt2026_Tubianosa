@@ -33,20 +33,22 @@ export class AlumniDashboardPage extends LitElement {
         ></app-header>
 
         <div class="section-pad">
-          <div class="grid grid-cols-3 gap-3">
-            <stat-card .value=${this.pending} label="Pending" tone="pending"></stat-card>
-            <stat-card .value=${this.approved} label="Approved" tone="approved"></stat-card>
-            <stat-card .value=${this.ready} label="Ready" tone="ready"></stat-card>
-          </div>
+          <div class="content-wrap grid gap-8 lg:grid-cols-[1.45fr_0.9fr]">
+            <div>
+              <div class="grid grid-cols-1 gap-4 sm:grid-cols-3">
+                <stat-card .value=${this.pending} label="Pending" tone="pending"></stat-card>
+                <stat-card .value=${this.approved} label="Approved" tone="approved"></stat-card>
+                <stat-card .value=${this.ready} label="Ready" tone="ready"></stat-card>
+              </div>
 
-          <div class="mt-6">
-            <primary-button
-              label="Request Document"
-              @button-click=${() => this.nav('select-document')}
-            ></primary-button>
-          </div>
+              <div class="mt-6 max-w-md">
+                <primary-button
+                  label="Request Document"
+                  @button-click=${() => this.nav('select-document')}
+                ></primary-button>
+              </div>
 
-          <div class="mt-8 space-y-4">
+              <div class="mt-8 grid gap-4 xl:grid-cols-2">
             <button
               class="card-surface flex w-full items-center justify-between px-4 py-4 text-left"
               @click=${() => this.nav('order-tracker')}
@@ -84,19 +86,21 @@ export class AlumniDashboardPage extends LitElement {
                 <p class="text-sm text-slate-500">View your Bookings</p>
               </div>
             </button>
-          </div>
+              </div>
+            </div>
 
-          <div class="mt-8">
-            <info-card
-              title="How it works"
-              .items=${[
-                'Select your required document',
-                'Schedule an appointment to avoid queues',
-                'Track your request status in real-time',
-                'Pick up when ready',
-              ]}
-              .highlighted=${true}
-            ></info-card>
+            <div>
+              <info-card
+                title="How it works"
+                .items=${[
+                  'Select your required document',
+                  'Schedule an appointment to avoid queues',
+                  'Track your request status in real-time',
+                  'Pick up when ready',
+                ]}
+                .highlighted=${true}
+              ></info-card>
+            </div>
           </div>
         </div>
 

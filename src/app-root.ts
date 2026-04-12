@@ -242,8 +242,8 @@ export class AppRoot extends LitElement {
 
   render() {
     return html`
-      <main class="min-h-screen bg-slate-200 p-0 sm:p-6">
-        <div class="phone-shell relative">${this.renderPage()}</div>
+      <main class="min-h-screen bg-[radial-gradient(circle_at_top,_#eef4ff,_#dce6f7_42%,_#cfdbf0)] p-0 md:px-6 md:py-4">
+        <div class="web-shell relative">${this.renderPage()}</div>
       </main>
     `;
   }

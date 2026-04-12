@@ -744,40 +744,33 @@ FINAL REMINDER:
 
 #### Screenshots
 
-**Login Screen | Alumni Dashboard | Alumni Profile**
+**Login Page | Alumni Dashboard | Alumni Profile**
 
 <p>
-  <img src="./image-12.png" alt="Login Screen" width="250" />
-  <img src="./image.png" alt="Alumni Dashboard" width="250" />
-  <img src="./image-1.png" alt="Alumni Profile" width="250" />
+  <img src="./image-13.png" alt="Login Page" width="250" />
+  <img src="./image-14.png" alt="Alumni Dashboard" width="250" />
+  <img src="./image-15.png" alt="Alumni Profile" width="250" />
 </p>
 
-**Document Selection Page | Appointment Selection Page | Request Review Page**
+**Select Document | Schedule Appointment | Review Request**
 
 <p>
-  <img src="./image-2.png" alt="Document Selection Page" width="250" />
-  <img src="./image-3.png" alt="Appointment Selection Page" width="250" />
-  <img src="./image-4.png" alt="Request Review Page" width="250" />
+  <img src="./image-16.png" alt="Select Document" width="250" />
+  <img src="./image-17.png" alt="Schedule Appointment" width="250" />
+  <img src="./image-18.png" alt="Review Request" width="250" />
 </p>
 
 **Order Tracker | Staff Login | Staff Dashboard**
 
 <p>
-  <img src="./image-5.png" alt="Order Tracker" width="250" />
-  <img src="./image-6.png" alt="Staff Login" width="250" />
-  <img src="./image-7.png" alt="Staff Dashboard" width="250" />
+  <img src="./image-19.png" alt="Order Tracker" width="250" />
+  <img src="./image-20.png" alt="Staff Login" width="250" />
+  <img src="./image-21.png" alt="Staff Dashboard" width="250" />
 </p>
 
-**Staff Profile | Status Filter Page | Status Filter Page**
+**Staff Profile | Staff Management**
 
 <p>
-  <img src="./image-8.png" alt="Staff Profile" width="250" />
-  <img src="./image-9.png" alt="Status Filter Page" width="250" />
-  <img src="./image-10.png" alt="Status Filter Page" width="250" />
-</p>
-
-**Status Filter Page**
-
-<p>
-  <img src="./image-11.png" alt="Status Filter Page" width="250" />
+  <img src="./image-22.png" alt="Staff Profile" width="250" />
+  <img src="./image-23.png" alt="Staff Management" width="250" />
 </p>

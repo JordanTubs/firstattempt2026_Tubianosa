@@ -64,13 +64,13 @@ export class BottomNav extends LitElement {
 
   render() {
     return html`
-      <nav class="absolute inset-x-0 bottom-0 border-t border-brand-blueDark/10 bg-brand-blue px-4 pb-[calc(env(safe-area-inset-bottom)+10px)] pt-3">
-        <div class="grid grid-cols-3 gap-3">
+      <nav class="absolute inset-x-0 bottom-0 border-t border-brand-blueDark/10 bg-brand-blue px-4 pb-[calc(env(safe-area-inset-bottom)+10px)] pt-3 md:static md:mx-auto md:mt-8 md:w-[calc(100%-4rem)] md:max-w-6xl md:rounded-3xl md:border md:border-brand-blue/20 md:px-6 md:pb-4">
+        <div class="grid grid-cols-3 gap-3 md:gap-6">
           ${this.items.map((item) => {
             const active = this.active === item.key;
             return html`
               <button
-                class="flex flex-col items-center gap-1 text-center"
+                class="flex flex-col items-center gap-1 text-center md:flex-row md:justify-center md:gap-3"
                 @click=${() => this.emitNavigate(item.key)}
               >
                 <span
@@ -80,7 +80,7 @@ export class BottomNav extends LitElement {
                 >
                   ${this.renderIcon(item.icon, active)}
                 </span>
-                <span class=${`text-xs ${active ? 'font-semibold text-white' : 'text-white/80'}`}>
+                <span class=${`text-xs md:text-sm ${active ? 'font-semibold text-white' : 'text-white/80'}`}>
                   ${item.label}
                 </span>
               </button>

@@ -20,8 +20,8 @@
 }
 
 @layer components {
-  .phone-shell {
-    @apply mx-auto min-h-screen w-full max-w-[430px] overflow-hidden bg-brand-bg shadow-[0_18px_45px_rgba(15,23,42,0.18)];
+  .web-shell {
+    @apply mx-auto min-h-screen w-full max-w-[1400px] overflow-hidden bg-brand-bg shadow-[0_18px_45px_rgba(15,23,42,0.18)] md:my-6 md:min-h-[calc(100vh-3rem)] md:rounded-[2rem];
   }
 
   .card-surface {
@@ -29,7 +29,7 @@
   }
 
   .section-pad {
-    @apply px-5 pb-28 pt-5;
+    @apply px-5 pb-28 pt-5 md:px-8 md:pb-10 md:pt-8;
   }
 
   .badge-pill {
@@ -38,5 +38,9 @@
 
   .input-field {
     @apply w-full rounded-2xl border-2 border-brand-blue/30 bg-white px-4 py-3 text-base text-slate-700 outline-none transition focus:border-brand-blue focus:ring-2 focus:ring-brand-blue/15;
+  }
+
+  .content-wrap {
+    @apply mx-auto w-full max-w-6xl;
   }
 }
