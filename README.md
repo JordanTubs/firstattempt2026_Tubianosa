@@ -51,12 +51,40 @@ Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwi
 
 #### Screenshots
 
-Create an `image` folder in the root directory and place all screenshots there. Each screenshot should include the full browser window and should be labeled properly. You can use the image tag to display them. Follow this [link](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images).
+Below are the screenshots of the web application.
 
-Example:
+Login Page  
+![Login Page](./image.png)
 
-```md
-![Login Screen](./image/login-page.png)
-![Alumni Dashboard](./image/alumni-dashboard.png)
-![Staff Management](./image/staff-management.png)
-```
+Alumni Dashboard  
+![Alumni Dashboard](./image-1.png)
+
+Alumni Profile  
+![Alumni Profile](./image-2.png)
+
+Select Document  
+![Select Document](./image-3.png)
+
+Schedule Appointment  
+![Schedule Appointment](./image-4.png)
+
+Review Request  
+![Review Request](./image-5.png)
+
+Order Tracker  
+![Order Tracker](./image-6.png)
+
+Staff Login  
+![Staff Login](./image-7.png)
+
+Staff Dashboard  
+![Staff Dashboard](./image-8.png)
+
+Staff Profile  
+![Staff Profile](./image-9.png)
+
+Staff Management  
+![Staff Management](./image-10.png)
+
+Additional Screenshot  
+![Additional Screenshot](./image-11.png)
