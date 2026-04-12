@@ -1,8 +1,8 @@
-## Tubs
+## Tubianosa
 
 #### Framework: Lit + Vite + Tailwind CSS
 
-#### Module: Document Request
+#### Module: Alumni Document Request
 
 #### Installation
 
@@ -12,7 +12,7 @@ To replicate and run this project follow the following steps using Windows Power
 winget install OpenJS.NodeJS.LTS
 nvm install lts
 nvm use lts
-git clone <clone repo link here>
+git clone https://github.com/JordanTubs/firstattempt2026_Tubianosa.git
 cd AppdevAct15
 npm install
 npm run dev
@@ -34,13 +34,20 @@ npm run preview
 
 ### AI Tools:
 
-1. Chat GPT
-2. Claude (Premium)
-3. VS Code - Github CoPilot
+1. Chat GPT(plus)
+2. Codex
+3. Gemini
 
 ### Prompt:
 
-Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwind CSS. Recreate the provided screenshots faithfully using clean, reusable, component-based frontend code. Do not redesign the UI. Keep the flow, layout, labels, navigation, card structure, and visual direction consistent with the screenshots. Use mock data only, frontend state only, and organize the project so it is easy for a 2nd year student to understand and maintain. Include both the alumni flow and staff flow, reusable components, separate page components, mock data files, working frontend-only navigation, and working staff filters and status updates.
+<details>
+<summary>View Prompt</summary>
+
+<br>
+
+Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwind CSS. Follow the provided screenshots closely, keep the same layout and flow, use reusable components, and use mock frontend-only data for both alumni and staff pages.
+
+</details>
 
 #### Screenshots
 
