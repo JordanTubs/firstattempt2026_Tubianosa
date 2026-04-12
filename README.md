@@ -45,7 +45,7 @@ npm run preview
 
 <br>
 
-Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwind CSS. Follow the provided screenshots closely, keep the same layout and flow, use reusable components, and use mock frontend-only data for both alumni and staff pages.
+Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwind CSS. Recreate the provided screenshots faithfully using clean, reusable, component-based frontend code. Do not redesign the UI. Keep the flow, layout, labels, navigation, card structure, and visual direction consistent with the screenshots. Use mock data only, frontend state only, and organize the project so it is easy for a 2nd year student to understand and maintain. Include both the alumni flow and staff flow, reusable components, separate page components, mock data files, working frontend-only navigation, and working staff filters and status updates.
 
 </details>
 
