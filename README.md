@@ -53,38 +53,26 @@ Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwi
 
 Below are the screenshots of the web application.
 
-Login Page  
-![Login Page](./image.png)
+<p>
+  <img src="./image.png" alt="Login Page" width="250" />
+  <img src="./image-1.png" alt="Alumni Dashboard" width="250" />
+  <img src="./image-2.png" alt="Alumni Profile" width="250" />
+</p>
 
-Alumni Dashboard  
-![Alumni Dashboard](./image-1.png)
+<p>
+  <img src="./image-3.png" alt="Select Document" width="250" />
+  <img src="./image-4.png" alt="Schedule Appointment" width="250" />
+  <img src="./image-5.png" alt="Review Request" width="250" />
+</p>
 
-Alumni Profile  
-![Alumni Profile](./image-2.png)
+<p>
+  <img src="./image-6.png" alt="Order Tracker" width="250" />
+  <img src="./image-7.png" alt="Staff Login" width="250" />
+  <img src="./image-8.png" alt="Staff Dashboard" width="250" />
+</p>
 
-Select Document  
-![Select Document](./image-3.png)
-
-Schedule Appointment  
-![Schedule Appointment](./image-4.png)
-
-Review Request  
-![Review Request](./image-5.png)
-
-Order Tracker  
-![Order Tracker](./image-6.png)
-
-Staff Login  
-![Staff Login](./image-7.png)
-
-Staff Dashboard  
-![Staff Dashboard](./image-8.png)
-
-Staff Profile  
-![Staff Profile](./image-9.png)
-
-Staff Management  
-![Staff Management](./image-10.png)
-
-Additional Screenshot  
-![Additional Screenshot](./image-11.png)
+<p>
+  <img src="./image-9.png" alt="Staff Profile" width="250" />
+  <img src="./image-10.png" alt="Staff Management" width="250" />
+  <img src="./image-11.png" alt="Additional Screenshot" width="250" />
+</p>
