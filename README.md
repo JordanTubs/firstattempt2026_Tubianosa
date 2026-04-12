@@ -6,17 +6,17 @@
 
 #### Installation
 
-To replicate and run this project follow the following steps using Windows Powershell:
+To replicate and run this project, follow these steps using Windows PowerShell:
 
 ```bash
 winget install OpenJS.NodeJS.LTS
-nvm install lts
-nvm use lts
 git clone https://github.com/JordanTubs/firstattempt2026_Tubianosa.git
-cd AppdevAct15
+cd firstattempt2026_Tubianosa
 npm install
 npm run dev
 ```
+
+After running `npm run dev`, open the local link shown in the terminal. It is usually `http://localhost:5173`.
 
 #### Build
 
@@ -34,7 +34,7 @@ npm run preview
 
 ### AI Tools:
 
-1. Chat GPT(plus)
+1. ChatGPT Plus
 2. Codex
 3. Gemini
 
@@ -51,7 +51,7 @@ Create a mobile-first Ateneo Alumni Document Request System using Lit and Tailwi
 
 #### Screenshots
 
-Create an `image` folder in your root directory and place all screenshots there. You can use the image tag to show the image. Follow this [link](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images).
+Create an `image` folder in the root directory and place all screenshots there. Each screenshot should include the full browser window and should be labeled properly. You can use the image tag to display them. Follow this [link](https://docs.github.com/en/get-started/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax#images).
 
 Example:
 
