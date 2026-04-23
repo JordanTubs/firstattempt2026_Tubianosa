@@ -742,6 +742,56 @@ FINAL REMINDER:
 - Use Lit + Tailwind
 - Keep it clean, reusable, and student-friendly
 
+#### ACTIVITY 15 Prompt
+
+Imagine that I am a college student. Using my assigned framework only, help me turn my existing web project into a proper Progressive Web App (PWA). Use the screenshot as the guide for the required vibe coding process and walk me through it step by step in a simple, student-friendly way.
+
+I want you to guide me through the full PWA requirements checklist, specifically:
+1. Generating a valid manifest.json with university branding
+2. Registering a service worker
+3. Implementing caching strategies so the app loads faster and works offline
+4. Managing the app icons using the assets provided in the branding kit
+
+Please do the following:
+- Use the framework already assigned to my project
+- Do not switch to another framework
+- Work with my existing project instead of replacing everything
+- Keep the implementation clean, simple, and easy to understand
+- Explain each step like I am a college student learning the process
+- Tell me exactly what files need to be added or edited
+- Explain what each file and code section does
+- Make sure the final project is runnable and suitable for student submission
+
+Help me in a vibe coding style, meaning:
+- guide me conversationally step by step
+- check what my current project already has
+- identify what is missing for PWA compliance
+- then implement each missing part one by one
+
+Make sure the final solution includes:
+- a valid manifest.json using university branding
+- a properly registered service worker
+- caching strategies for faster loading and offline support
+- proper app icons based on the branding kit assets
+
+When you respond, organize your answer like this:
+1. Project check / what already exists
+2. Missing PWA requirements
+3. Files to add or edit
+4. Code for each file
+5. Explanation of what each part does
+6. Final testing steps to confirm the app works as a PWA
+
+Keep everything practical, minimal, and beginner-friendly.
+
+#### Errors Fixed Manually
+
+1. Fixed README screenshot rendering because the image markdown was inside a code block, so GitHub showed raw text instead of actual images.
+2. Corrected screenshot file paths in the README because some filenames did not match the real image files in the repository.
+3. Updated screenshot labels and spacing in the README so the displayed images matched the correct screen names and order.
+4. Cleaned the git repository by removing generated files like `node_modules` and `dist` from tracking and adding a `.gitignore`.
+5. Adjusted the app layout from a strict mobile phone frame into a more web-style responsive layout while keeping the original flow and visual style.
+
 #### Screenshots
 
 **Login Page | Alumni Dashboard | Alumni Profile**

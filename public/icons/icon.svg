@@ -1,0 +1,9 @@
+<svg width="512" height="512" viewBox="0 0 512 512" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <rect width="512" height="512" rx="112" fill="#1F3F99"/>
+  <circle cx="256" cy="256" r="146" fill="white" fill-opacity="0.12"/>
+  <circle cx="256" cy="256" r="112" fill="white"/>
+  <circle cx="256" cy="256" r="95" fill="#1F3F99"/>
+  <path d="M182 334V184H218L256 271L294 184H330V334H298V236L264 311H248L214 236V334H182Z" fill="white"/>
+  <path d="M156 164C156 154.059 164.059 146 174 146H338C347.941 146 356 154.059 356 164V348C356 357.941 347.941 366 338 366H174C164.059 366 156 357.941 156 348V164Z" stroke="white" stroke-opacity="0.22" stroke-width="8"/>
+  <text x="256" y="398" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="44" font-weight="700" fill="white">ADDU</text>
+</svg>
